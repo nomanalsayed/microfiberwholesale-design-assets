@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commercial Microfiber Solutions for Schools & Universities</title>
+    
+    <!-- Meta Tags for SEO & Performance -->
+    <meta name="description" content="Commercial microfiber cleaning systems for schools & universities. Durable towels, mops, and kits designed for high-traffic education facilities.">
+    <meta name="theme-color" content="#1779D4">
+
+    <!-- Inter font with optimizations -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        :root {
+            --mw-blue-dark: #1779D4;
+            --mw-blue-light: #38B6FF;
+            --mw-red: #DC3C44;
+            --mw-gray-dark: #4B5563;
+            --mw-text: #020617;
+            --mw-success: #22C55E;
+        }
+
+        * {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* ===== VERSION 2 LAYOUT STYLES ===== */
+        
+        /* Alternating section pattern */
+        .section-alt-1 {
+            background: linear-gradient(135deg, #1779D4 0%, #125EA5 100%);
+            color: white;
+        }
+
+        .section-alt-2 {
+            background: #f8f9fa;
+        }
+
+        .section-white {
+            background: white;
+        }
+
+        /* Hero card design */
+        .v2-hero-card {
+            max-width: 600px;
+        }
+
+        /* Two-column alternating layout */
+        .v2-split-left {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .v2-split-right {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .v2-split-right > :first-child {
+            order: 2;
+        }
+
+        .v2-split-right > :last-child {
+            order: 1;
+        }
+
+        /* Card grid for solutions */
+        .v2-solutions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .v2-solution-card {
+            padding: 32px 24px;
+            border-radius: 8px;
+            border: 1px solid #e5e7eb;
+            transition: all 0.3s ease;
+            background: white;
+        }
+
+        .v2-solution-card:hover {
+            box-shadow: 0 12px 24px rgba(23, 121, 212, 0.15);
+            transform: translateY(-4px);
+        }
+
+        .v2-solution-card h3 {
+            font-size: 18px;
+            font-weight: 700;
+            color: #020617;
+            margin-bottom: 12px;
+        }
+
+        .v2-solution-card p {
+            font-size: 14px;
+            color: #4B5563;
+            line-height: 1.6;
+            margin-bottom: 16px;
+        }
+
+        .v2-solution-card a {
+            color: #1779D4;
+            font-weight: 600;
+            font-size: 13px;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .v2-solution-card a:hover {
+            color: #125EA5;
+        }
+
+        /* Comparison matrix */
+        .v2-comparison {
+            display: grid;
+            gap: 16px;
+        }
+
+        .v2-compare-row {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 16px;
+            padding: 16px;
+            background: white;
+            border-radius: 6px;
+            border: 1px solid #e5e7eb;
+        }
+
+        .v2-compare-row.header {
+            background: #1779D4;
+            color: white;
+            font-weight: 700;
+            border: none;
+        }
+
+        .v2-compare-row.highlight {
+            background: #f0f9ff;
+            border-color: #0284c7;
+        }
+
+        .v2-compare-label {
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .v2-compare-value {
+            text-align: center;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .v2-compare-row.header .v2-compare-value {
+            text-align: center;
+        }
+
+        /* Stats row */
+        .v2-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 24px;
+            margin: 40px 0;
+        }
+
+        .v2-stat {
+            text-align: center;
+        }
+
+        .v2-stat-number {
+            font-size: 36px;
+            font-weight: 800;
+            color: #1779D4;
+            margin-bottom: 4px;
+        }
+
+        .v2-stat-label {
+            font-size: 13px;
+            color: #4B5563;
+            font-weight: 500;
+        }
+
+        /* Feature checklist */
+        .v2-feature-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .v2-feature {
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+        }
+
+        .v2-feature-icon {
+            flex-shrink: 0;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: #e8f5e9;
+            color: #22C55E;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 12px;
+        }
+
+        .v2-feature-text {
+            font-size: 14px;
+            color: #4B5563;
+            line-height: 1.5;
+        }
+
+        /* CTA Buttons */
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 28px;
+            background: linear-gradient(135deg, #1779D4 0%, #125EA5 100%);
+            color: white;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 14px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(23, 121, 212, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(23, 121, 212, 0.4);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 28px;
+            background: transparent;
+            color: #1779D4;
+            border: 2px solid #1779D4;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(23, 121, 212, 0.05);
+        }
+
+        /* Form styling */
+        .v2-form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            margin-bottom: 12px;
+        }
+
+        .v2-form-label {
+            font-size: 13px;
+            font-weight: 600;
+            color: #020617;
+        }
+
+        .v2-form-input {
+            padding: 10px 12px;
+            border: 1px solid #e5e7eb;
+            border-radius: 6px;
+            font-size: 14px;
+            transition: all 0.2s ease;
+        }
+
+        .v2-form-input:focus {
+            outline: none;
+            border-color: #1779D4;
+            box-shadow: 0 0 0 3px rgba(23, 121, 212, 0.1);
+        }
+
+        /* Trust badges */
+        .v2-trust-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 20px 0;
+        }
+
+        .v2-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 12px;
+            background: rgba(34, 197, 94, 0.1);
+            border: 1px solid rgba(34, 197, 94, 0.3);
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 600;
+            color: #16a34a;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .v2-split-left,
+            .v2-split-right {
+                grid-template-columns: 1fr;
+            }
+
+            .v2-split-right > :first-child {
+                order: 1;
+            }
+
+            .v2-split-right > :last-child {
+                order: 2;
+            }
+
+            .v2-compare-row {
+                grid-template-columns: 1fr;
+            }
+
+            .v2-stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* ===== END VERSION 2 STYLES ===== */
+    </style>
+</head>
+
+<body class="bg-white">
+    
+    <!-- NAVIGATION (Same as V1) -->
+    <header class="border-b border-gray-200 sticky top-0 z-50 bg-white">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="font-bold text-xl text-gray-900">Microfiber Wholesale</div>
+            <nav class="hidden md:flex gap-8 text-sm font-medium">
+                <a href="#" class="text-gray-600 hover:text-gray-900">Products</a>
+                <a href="#" class="text-gray-600 hover:text-gray-900">Solutions</a>
+                <a href="#" class="text-gray-600 hover:text-gray-900">About</a>
+            </nav>
+            <button class="btn-primary text-sm">Get Quote</button>
+        </div>
+    </header>
+
+    <!-- ===== HERO V2: MINIMAL TEXT-FIRST ===== -->
+    <section class="section-alt-1 py-20 md:py-32">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="v2-hero-card">
+                <div class="text-sm font-bold text-blue-300 mb-4 uppercase tracking-wide">Solutions for Education</div>
+                <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">Commercial Microfiber Cleaning Systems</h1>
+                <p class="text-xl text-blue-100 mb-8 leading-relaxed">From single campuses to multi-location districts, we supply durable microfiber towels, mops, and cleaning systems engineered for daily institutional use, sanitation performance, and long-term cost control.</p>
+                
+                <div class="v2-feature-list mb-8">
+                    <div class="v2-feature text-blue-50">
+                        <span class="w-5 h-5 rounded-full bg-green-400 flex items-center justify-center text-white text-xs font-bold flex-shrink-0">✓</span>
+                        <span>Designed for high-touch classroom and facility environments</span>
+                    </div>
+                    <div class="v2-feature text-blue-50">
+                        <span class="w-5 h-5 rounded-full bg-green-400 flex items-center justify-center text-white text-xs font-bold flex-shrink-0">✓</span>
+                        <span>Engineered for 300+ commercial wash cycles</span>
+                    </div>
+                    <div class="v2-feature text-blue-50">
+                        <span class="w-5 h-5 rounded-full bg-green-400 flex items-center justify-center text-white text-xs font-bold flex-shrink-0">✓</span>
+                        <span>Volume pricing available for schools and districts</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button class="inline-flex items-center justify-center bg-white text-blue-600 font-bold px-8 py-3 rounded-lg hover:bg-gray-50 transition">
+                        View Product Categories
+                        <i data-lucide="arrow-right" class="w-5 h-5 ml-2"></i>
+                    </button>
+                </div>
+
+                <div class="mt-10 pt-10 border-t border-blue-400 text-blue-200 text-sm font-semibold">
+                    Bulk Pricing • Fast Warehouse Shipping • No Minimums Required
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== STATS SECTION ===== -->
+    <section class="section-alt-2 py-16 md:py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="v2-stats">
+                <div class="v2-stat">
+                    <div class="v2-stat-number">300+</div>
+                    <div class="v2-stat-label">Wash Cycles</div>
+                </div>
+                <div class="v2-stat">
+                    <div class="v2-stat-number">40-60%</div>
+                    <div class="v2-stat-label">Less Chemical Use</div>
+                </div>
+                <div class="v2-stat">
+                    <div class="v2-stat-number">99%</div>
+                    <div class="v2-stat-label">Bacteria Removal</div>
+                </div>
+                <div class="v2-stat">
+                    <div class="v2-stat-number">35%</div>
+                    <div class="v2-stat-label">Avg. Budget Savings</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SPLIT SECTION 1: Challenges & Solutions ===== -->
+    <section class="section-white py-20 md:py-28">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="v2-split-left">
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-900 mb-6">Built for the Realities of Institutional Cleaning</h2>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">Education facilities face unique challenges: high daily traffic, limited custodial staff, strict sanitation expectations, and ongoing budget pressure. Our microfiber systems are designed specifically to address those demands.</p>
+                    <button class="btn-primary">Learn More</button>
+                </div>
+                <div class="space-y-6">
+                    <div class="p-6 bg-blue-50 rounded-lg border-l-4 border-blue-600">
+                        <h3 class="font-bold text-gray-900 mb-2">High-Touch Surfaces</h3>
+                        <p class="text-sm text-gray-600">Desks, railings, cafeteria tables, restroom fixtures, athletic facilities — microfiber captures and removes debris and bacteria more effectively.</p>
+                    </div>
+                    <div class="p-6 bg-green-50 rounded-lg border-l-4 border-green-600">
+                        <h3 class="font-bold text-gray-900 mb-2">Budget-Conscious Purchasing</h3>
+                        <p class="text-sm text-gray-600">Extended wash lifespans and lower chemical requirements reduce long-term supply replacement costs.</p>
+                    </div>
+                    <div class="p-6 bg-orange-50 rounded-lg border-l-4 border-orange-600">
+                        <h3 class="font-bold text-gray-900 mb-2">Large Floor Areas</h3>
+                        <p class="text-sm text-gray-600">Mop pads and kits designed for hallways, gyms, cafeterias — cleaning more area in less time.</p>
+                    </div>
+                    <div class="p-6 bg-purple-50 rounded-lg border-l-4 border-purple-600">
+                        <h3 class="font-bold text-gray-900 mb-2">Durable for Daily Use</h3>
+                        <p class="text-sm text-gray-600">Engineered for commercial laundering and repeated institutional use, withstands demanding custodial schedules.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SOLUTIONS GRID ===== -->
+    <section class="section-alt-2 py-20 md:py-28">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-12">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Microfiber Solutions for Education Facilities</h2>
+                <p class="text-lg text-gray-600">Explore our most requested institutional cleaning categories:</p>
+            </div>
+            <div class="v2-solutions-grid">
+                <div class="v2-solution-card">
+                    <div class="w-12 h-12 rounded-lg bg-blue-100 flex items-center justify-center mb-4">
+                        <i data-lucide="layers" class="w-6 h-6 text-blue-600"></i>
+                    </div>
+                    <h3>Microfiber Towels</h3>
+                    <p>Commercial-grade, color-coded towels for classrooms, restrooms, cafeterias, and administrative spaces. Multiple sizes and GSM options available.</p>
+                    <a href="#">View Towel Options →</a>
+                </div>
+
+                <div class="v2-solution-card">
+                    <div class="w-12 h-12 rounded-lg bg-green-100 flex items-center justify-center mb-4">
+                        <i data-lucide="grid-3x3" class="w-6 h-6 text-green-600"></i>
+                    </div>
+                    <h3>Microfiber Mop Systems</h3>
+                    <p>Flat mop systems, replacement pads, and kits designed for efficient cleaning of large floor areas.</p>
+                    <a href="#">Explore Mop Systems →</a>
+                </div>
+
+                <div class="v2-solution-card">
+                    <div class="w-12 h-12 rounded-lg bg-purple-100 flex items-center justify-center mb-4">
+                        <i data-lucide="sparkles" class="w-6 h-6 text-purple-600"></i>
+                    </div>
+                    <h3>Glass & Surface Cloths</h3>
+                    <p>Lint-free cloths ideal for windows, display cases, lab equipment, and administrative offices.</p>
+                    <a href="#">View Surface Cloths →</a>
+                </div>
+
+                <div class="v2-solution-card">
+                    <div class="w-12 h-12 rounded-lg bg-orange-100 flex items-center justify-center mb-4">
+                        <i data-lucide="feather" class="w-6 h-6 text-orange-600"></i>
+                    </div>
+                    <h3>Dusting Tools</h3>
+                    <p>High-reach and detail dusting tools for ventilation areas, lockers, shelving, and specialty surfaces.</p>
+                    <a href="#">Explore Dusting Tools →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== COMPARISON TABLE REDESIGNED ===== -->
+    <section class="section-white py-20 md:py-28">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-gray-900 mb-4">Why Schools Are Transitioning from Cotton to Microfiber</h2>
+            <p class="text-lg text-gray-600 mb-12">Microfiber is designed for institutional efficiency — supporting sanitation performance while lowering long-term operational costs.</p>
+
+            <div class="v2-comparison">
+                <div class="v2-compare-row header">
+                    <div class="v2-compare-label">Feature</div>
+                    <div class="v2-compare-value">Microfiber</div>
+                    <div class="v2-compare-value">Traditional Cotton</div>
+                </div>
+                
+                <div class="v2-compare-row highlight">
+                    <div class="v2-compare-label">Wash Lifespan</div>
+                    <div class="v2-compare-value text-blue-600 font-bold">300+ commercial washes</div>
+                    <div class="v2-compare-value text-gray-600">75–100 washes</div>
+                </div>
+
+                <div class="v2-compare-row">
+                    <div class="v2-compare-label">Bacteria Removal</div>
+                    <div class="v2-compare-value text-blue-600 font-bold">Up to 99% mechanical</div>
+                    <div class="v2-compare-value text-gray-600">Lower capture rate</div>
+                </div>
+
+                <div class="v2-compare-row highlight">
+                    <div class="v2-compare-label">Chemical Usage</div>
+                    <div class="v2-compare-value text-blue-600 font-bold">40–60% reduction possible</div>
+                    <div class="v2-compare-value text-gray-600">Higher reliance</div>
+                </div>
+
+                <div class="v2-compare-row">
+                    <div class="v2-compare-label">Cost Per Use</div>
+                    <div class="v2-compare-value text-blue-600 font-bold">Lower over lifecycle</div>
+                    <div class="v2-compare-value text-gray-600">Higher over time</div>
+                </div>
+            </div>
+
+            <p class="text-xs text-gray-500 mt-6">*Results may vary based on cleaning protocol.</p>
+        </div>
+    </section>
+
+    <!-- ===== SPLIT SECTION 2: Pricing & Quote ===== -->
+    <section class="section-alt-2 py-20 md:py-28">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="v2-split-right">
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6">Flexible Pricing for Schools & Districts</h2>
+                    <p class="text-gray-600 mb-8">We work with:</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex gap-3">
+                            <span class="text-blue-600 font-bold">•</span>
+                            <span class="text-gray-700">Individual private and public schools</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-blue-600 font-bold">•</span>
+                            <span class="text-gray-700">Multi-campus institutions</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-blue-600 font-bold">•</span>
+                            <span class="text-gray-700">Large school districts</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-blue-600 font-bold">•</span>
+                            <span class="text-gray-700">Universities and facilities departments</span>
+                        </li>
+                    </ul>
+                    <p class="text-sm font-semibold text-gray-900">Volume pricing tiers available.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-lg border border-gray-200">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Ready to Upgrade Your School's Cleaning Program?</h3>
+                    <p class="text-sm text-gray-600 mb-6">Tell us about your facility and estimated usage. Most schools receive a custom quote within 2 business days.</p>
+
+                    <form class="space-y-4">
+                        <div class="v2-form-group">
+                            <label class="v2-form-label">Full Name</label>
+                            <input type="text" class="v2-form-input" placeholder="John Smith" required>
+                        </div>
+
+                        <div class="v2-form-group">
+                            <label class="v2-form-label">School or District Name</label>
+                            <input type="text" class="v2-form-input" placeholder="Central High School" required>
+                        </div>
+
+                        <div class="v2-form-group">
+                            <label class="v2-form-label">Email Address</label>
+                            <input type="email" class="v2-form-input" placeholder="name@school.edu" required>
+                        </div>
+
+                        <div class="v2-form-group">
+                            <label class="v2-form-label">Phone Number</label>
+                            <input type="tel" class="v2-form-input" placeholder="(555) 123-4567" required>
+                        </div>
+
+                        <div class="v2-form-group">
+                            <label class="v2-form-label">Estimated Monthly Usage</label>
+                            <select class="v2-form-input" required>
+                                <option>Select usage level...</option>
+                                <option>Under 50 items/month</option>
+                                <option>50-200 items/month</option>
+                                <option>200-500 items/month</option>
+                                <option>500+ items/month</option>
+                            </select>
+                        </div>
+
+                        <div class="v2-form-group">
+                            <label class="v2-form-label">Product Categories of Interest</label>
+                            <select class="v2-form-input" required>
+                                <option>Select categories...</option>
+                                <option>Microfiber Towels</option>
+                                <option>Mop Systems</option>
+                                <option>Glass & Surface Cloths</option>
+                                <option>All Products</option>
+                            </select>
+                        </div>
+
+                        <div class="bg-green-50 border-l-4 border-green-600 p-3 my-4">
+                            <p class="text-xs font-semibold text-green-800">✓ No obligation  •  ✓ Free consultation  •  ✓ Quick response</p>
+                        </div>
+
+                        <button type="submit" class="btn-primary w-full justify-center">
+                            Request School Pricing
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SPECIALIST SECTION ===== -->
+    <section class="section-alt-1 py-16 md:py-24">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold text-white mb-6">Your Dedicated Education Contact</h2>
+                    <p class="text-blue-100 mb-8 leading-relaxed">Our team works directly with custodial directors, facility managers, and procurement officers to structure supply programs that align with institutional cleaning needs.</p>
+                    
+                    <div class="bg-white bg-opacity-10 backdrop-blur p-6 rounded-lg border border-blue-400 border-opacity-30">
+                        <p class="font-bold text-white text-lg mb-1">Julia Brown</p>
+                        <p class="text-blue-200 text-sm mb-4">Your future account rep is ready to help!</p>
+                        <p class="text-white font-semibold text-sm mb-1">julia@microfiberwholesale.com</p>
+                        <p class="text-white font-bold text-lg">(818) 129-4954</p>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="v2-feature text-white">
+                        <span class="w-5 h-5 rounded-full bg-green-400 flex items-center justify-center text-white text-xs font-bold flex-shrink-0">✓</span>
+                        <div>
+                            <p class="font-bold">Expert in K-12 & university cleaning</p>
+                            <p class="text-sm text-blue-200">Years of experience working with education facilities</p>
+                        </div>
+                    </div>
+                    <div class="v2-feature text-white">
+                        <span class="w-5 h-5 rounded-full bg-green-400 flex items-center justify-center text-white text-xs font-bold flex-shrink-0">✓</span>
+                        <div>
+                            <p class="font-bold">Helps with bulk pricing & supply planning</p>
+                            <p class="text-sm text-blue-200">Custom solutions for your facility needs</p>
+                        </div>
+                    </div>
+                    <div class="v2-feature text-white">
+                        <span class="w-5 h-5 rounded-full bg-green-400 flex items-center justify-center text-white text-xs font-bold flex-shrink-0">✓</span>
+                        <div>
+                            <p class="font-bold">Works with schools nationwide</p>
+                            <p class="text-sm text-blue-200">Trusted partner for districts large and small</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-gray-400 py-12">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <p class="font-bold text-white mb-4 text-sm">Company</p>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-white">About</a></li>
+                        <li><a href="#" class="hover:text-white">Careers</a></li>
+                        <li><a href="#" class="hover:text-white">Press</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="font-bold text-white mb-4 text-sm">Products</p>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-white">Towels</a></li>
+                        <li><a href="#" class="hover:text-white">Mops</a></li>
+                        <li><a href="#" class="hover:text-white">Kits</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="font-bold text-white mb-4 text-sm">Resources</p>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-white">Blog</a></li>
+                        <li><a href="#" class="hover:text-white">Case Studies</a></li>
+                        <li><a href="#" class="hover:text-white">Guides</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="font-bold text-white mb-4 text-sm">Legal</p>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-white">Privacy</a></li>
+                        <li><a href="#" class="hover:text-white">Terms</a></li>
+                        <li><a href="#" class="hover:text-white">Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-sm">© 2025 Microfiber Wholesale. All rights reserved.</p>
+                    <div class="flex gap-6 mt-4 md:mt-0 text-sm">
+                        <a href="#" class="hover:text-white">Privacy</a>
+                        <a href="#" class="hover:text-white">Terms</a>
+                        <a href="#" class="hover:text-white">Cookies</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+        });
+    </script>
+</body>
+
+</html>
